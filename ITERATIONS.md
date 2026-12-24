@@ -61,3 +61,9 @@ are logged at their real length, not padded.
 - Made the title shot deterministic regardless of any local save
   (always shows "Start the round" when staged).
 - Screenshot reviewed: yes, final hero + title.
+
+## Round 6 — 2.5D perspective (Aaron request, 2026-12-24 evening)
+- Render-only change: ground-plane squash, deepened south cliff faces,
+  house side walls, taller lighthouse/torii/volcano, long dusk shadows.
+  Gameplay untouched. Sim re-run 30/30, no console errors.
+- Re-shot all 4 submission screenshots from the 2.5D build.
