@@ -25,6 +25,17 @@ light every beacon, and come home for supper.
 - **Sail and walk**: WASD/arrows or click-to-sail, Shift to catch the
   wind, E to moor/step ashore/board/talk/deliver/light a beacon.
   Touch gets a virtual stick and an E button.
+- **A living archipelago**: dolphin pods arc through the channels,
+  cats and chickens wander Gullhaven, a fox haunts the shrine, a
+  monkey soaks at Ember Springs and crabs sidle on Wreckwater.
+  Cloud shadows slide over the sea, kelp beds sway in the shallows,
+  dusk glitter and fireflies come out with the lanterns, and every
+  island has its own signpost, gardens, laundry lines, koi pond,
+  lava pool or treasure dig.
+- **Fifteen drift bottles**: optional exploration hidden across the
+  fog, each with a scrap of lore from the islanders; every five
+  found earns a star. Tracked on the compass pill, the quest log
+  and the settlement screen.
 - **Twelve letters, five beacons**: a named chain of senders and
   recipients across all five islands, each delivery a small dialogue
   choice (kindness earns ★), each completion a stamp slammed into

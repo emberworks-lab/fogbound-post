@@ -67,3 +67,58 @@ are logged at their real length, not padded.
   house side walls, taller lighthouse/torii/volcano, long dusk shadows.
   Gameplay untouched. Sim re-run 30/30, no console errors.
 - Re-shot all 4 submission screenshots from the 2.5D build.
+
+## Round 7 — Living archipelago + drift bottles (2026-12-25, ≈15 min)
+- Audit first, from the screenshots: title/village already read well;
+  the weakest link was open-world aliveness and exploration depth —
+  large flat empty sea, islands as static dioramas, nothing to do
+  between deliveries, volcano/shrine/home sparse at walk zoom.
+  Gemini was NOT consulted this round (the cloud browser was
+  read-only / not signed in, two attempts stalled before login);
+  direction came from this audit alone. Recorded honestly, not
+  dressed up as a consultation.
+- Optional exploration: 15 drift bottles hidden across the fog,
+  each with a lore scrap, glass-clink sfx, spark burst, compass
+  glint when near, tally pill under the compass, quest-log and
+  settlement rows, save/load persistence; every five earns ★,
+  the last earns ★+2. First-bottle glint toast teaches it.
+  Bottle positions were verified against the island shape math —
+  three first picks sat on land under the island art and one in
+  the collision dead zone; all moved to verified open water.
+- Sea life: three dolphin pods arcing on circuits, drifting cloud
+  shadows, kelp beds in the shallows, dusk sun-glitter, far
+  horizon islets, foreground fog wisps, fireflies / ember motes /
+  ghost wisps at dusk and night.
+- Island life: eight named critters (Miso and Biscuit the cats,
+  Pecky and Dumpling the chickens, Suzu the shrine fox, Onsen
+  the soaking monkey, Pinchy and Sideways the crabs) wandering
+  their islands, each greetable with E; signposts naming every
+  island; laundry lines, garden plots, beehives, a village well,
+  koi pond, ema plaque rack, bamboo, lava channel pool with
+  crust islands, obsidian shards, treasure dig, barrels and
+  bones; meadow/ash patches, beach shells and starfish,
+  stepping-stone paths to the beacons; volcano rock facets, ash
+  streaks and a crater smoke plume; house flower boxes; fruit
+  dots and scalloped shade on canopies.
+- Feel: head-on coast contact now slides tangentially instead of
+  sticking; click-to-sail veers around coasts (verified Beacon ->
+  Shrine and Shrine -> Ember by click alone; a click straight
+  across an island can still beach — click around, as before);
+  sail upgrades are visible (bigger sail, stripe at Lv2, brass
+  trim at Lv3); the title boat sails a lazy circuit (verified
+  open water — the first ellipse crossed Gullhaven's centre);
+  HUD shrinks on short screens.
+- Verification: sim 30/30, no console errors; extra headless
+  checks for bottle collection / 5-bottle star / reset (4/4);
+  keyboard-steered route QA moored at Gullhaven, Sakura Shrine,
+  Ember Springs and Wreckwater; panels eyeballed (quest — fixed
+  the bottles line hiding under Back — how, settlement, pause,
+  dialogue, reply, upgrades, album); close-ups of every island
+  at walk zoom plus daytime, dawn, night and phone-landscape;
+  submission payload assembled via main.ts (dossier 884 KB).
+  Headless frame time is CPU-bound here (R6 ≈83 ms median, R7
+  ≈100 ms in software rendering); static sea points are now
+  pre-filtered and cloud shadows use a pre-baked sprite.
+- Screenshot reviewed: yes, all 4 final shots (1280×720,
+  116–148 KiB, under the 256 KiB cap) plus the panel/close-up
+  captures above, before and after fixes.
