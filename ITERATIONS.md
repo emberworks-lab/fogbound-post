@@ -168,3 +168,40 @@ are logged at their real length, not padded.
   under the 1,572,864 cap.
 - Time: about 21 minutes of editing and verification this round
   (09:51-10:12 HKT), Gemini not consulted.
+
+## Round 9 — Final-round repair + living sea (2026-12-26)
+- Diagnosis from the R3 screenshots (963/6,876 after Round 8, vs
+  232/6,357 in R2): the Round 8 first-frame enlargement overshot —
+  boat/postman read oversized against houses and NPCs, the route
+  dots looked like a pearl necklace, and the delivery stamp disc
+  (148px, text cropped to "OGBOUND POS") covered the village in
+  shot 2. Pairwise variance may also have played a part; the
+  visible regressions were reverted either way. Gemini was not
+  consulted this round.
+- Reverted halfway: hull 1.3x->1.14x, sail 1.22x->1.08x, postman
+  1.1/1.16x->1.0/1.05x, softer boat halo; route dots finer
+  (13/9/3.6px -> 10/6.5/2.6px), target ring and envelope smaller;
+  stamp disc 74->56px radius, moved up/right, label reads
+  "FOG POST" uncropped, staging shows it settled not mid-slam;
+  title buttons 272->248px with a stronger subtitle backing;
+  hero boat staged in open channel water, storm shot staged
+  earlier (21:03) so the volcano reads. Round 8's responsive
+  panel fixes kept.
+- Panel audit at 1280x720, 800x600, 393x852, 844x390 and
+  1920x1080 found and fixed: upgrades Close button overlapping
+  the upgrade buttons; pause panel clipping its last button;
+  quest log overflowing short landscape windows (now two
+  columns) and crowding its Back button at 800x600; album
+  staging showing 0 stamps after a delivery.
+- Living sea: two ambient fishing sails work the channels
+  (lanterns lit at dusk) and a whale surfaces and spouts in the
+  deep channel; house windows gain a warm halo at dusk, roofs
+  get tile seams, and the volcano's yellow lava core — floating
+  27px below the crater — is back inside it.
+- Verification: sim 30/30, no console errors; dialogue, quest,
+  album, pause, how-to, upgrades and settlement panels eyeballed
+  at desktop, phone portrait/landscape and 800x600; intro,
+  wreck-island and daytime captures checked; kit check
+  16 passed / 0 failed with the existing transcript bundle;
+  zero external references. All 4 final screenshots eyeballed
+  (117-148 KiB, under the 256 KiB cap).

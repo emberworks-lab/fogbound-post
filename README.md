@@ -25,7 +25,8 @@ light every beacon, and come home for supper.
 - **Sail and walk**: WASD/arrows or click-to-sail, Shift to catch the
   wind, E to moor/step ashore/board/talk/deliver/light a beacon.
   Touch gets a virtual stick and an E button.
-- **A living archipelago**: dolphin pods arc through the channels,
+- **A living archipelago**: dolphin pods arc through the channels, two fishing sails work
+  the routes and a whale surfaces in the deep channel,
   cats and chickens wander Gullhaven, a fox haunts the shrine, a
   monkey soaks at Ember Springs and crabs sidle on Wreckwater.
   Cloud shadows slide over the sea, kelp beds sway in the shallows,
