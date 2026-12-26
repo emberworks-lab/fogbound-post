@@ -49,8 +49,10 @@ light every beacon, and come home for supper.
   bring rain, lightning and a shove.
 - **Stationery HUD**: a parchment mail card (next delivery, ✉ n/12,
   ⚓ n/5, ★), a round brass compass minimap with explored islands,
-  lit beacons, a red dashed route and a sun/moon rim, an edge
-  pointer to your target, and in-world [E] prompts.
+  lit beacons, a golden dotted route with direction chevrons and a
+  sun/moon rim, an edge pointer to your target, and in-world [E]
+  prompts. The title screen and HUD adapt to phone portrait and
+  short landscape windows.
 - **Complete loop**: attract-mode title over the dusk archipelago,
   how-to-play, start/continue (localStorage save), pause, quest log
   (J), stamp album (B), and a settlement screen with time, stamps

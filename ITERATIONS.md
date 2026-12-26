@@ -122,3 +122,49 @@ are logged at their real length, not padded.
 - Screenshot reviewed: yes, all 4 final shots (1280×720,
   116–148 KiB, under the 256 KiB cap) plus the panel/close-up
   captures above, before and after fixes.
+
+## Round 8 — First-frame readability + responsive panels (2026-12-26)
+- Audit from the R2 screenshots (232/6,357): the hero boat and
+  postman were small in frame, the golden route dashes were thin,
+  and the title-screen boat sat hidden behind Gullhaven. Gemini
+  was not consulted this round; direction came from Aaron's
+  first-frame brief (bigger boat/postman, brighter lighthouse
+  route, title button wording).
+- Hero readability: hull scaled 1.3x, mast/sail 1.22x, postman
+  1.1x at the tiller and 1.16x ashore, larger bow lantern, warm
+  halo behind the boat, stronger wake. Route redrawn as three
+  layers of dotted gold (dark halo, bright gold, cream core)
+  with direction chevrons, a bigger pulsing target ring and
+  envelope; the compass route, target envelope and player arrow
+  grew to match, as did the off-screen edge pointer. Lighthouse
+  beam lengthened and brightened; beacon glows lifted.
+- Title: primary button now reads "Set sail — 12 letters"
+  (continue: "Continue delivering", how: "How to sail &
+  deliver"), buttons widened, and the attract boat stages in
+  the open channel where it can be seen. Enter on the menu now
+  continues a save instead of starting over; B opens the album.
+- Responsive fixes found by shooting 393x852, 844x390, 800x600
+  and 1920x1080: title stacks its buttons in one column on
+  narrow screens and compresses on short ones (stamp album was
+  off-screen in portrait, subtitle under the buttons in
+  landscape); mail card shrinks on narrow screens; how-to,
+  quest log, album, pause, settlement, dialogue and upgrades
+  panels all fit phone portrait and landscape now (several
+  overflowed or overlapped before).
+- Verification: sim 30/30, no console errors; keyboard sailing,
+  click-to-sail, walking, bottle collection, menu Enter/B keys
+  exercised headlessly; day and night route readability checked;
+  dialogue/upgrades/quest/album/pause/settlement eyeballed at
+  desktop and phone sizes; kit check 16 passed / 0 failed with
+  the existing transcript bundle. Software-render frame time
+  stayed ~100 ms median in headless Chromium (same as Round 7;
+  real GPUs are far faster).
+- Screenshot reviewed: yes, all 4 final shots plus the panel
+  and viewport captures above, before and after fixes.
+- Follow-up from the intro capture: the postman spawned directly
+  behind Mabel's prompt; spawn moved to open grass west of the
+  post office so player, route chevrons and Mabel all read in
+  the first frame. Dossier rebuilt via main.ts: 913,946 bytes,
+  under the 1,572,864 cap.
+- Time: about 21 minutes of editing and verification this round
+  (09:51-10:12 HKT), Gemini not consulted.
